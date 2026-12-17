@@ -1,0 +1,6 @@
+[![make.fun · u-kilnforge-auto-the-funniest-three-word-production-793ef318](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-funniest-three-word-production-793ef318)
+[![rank](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318/tanakatsu33/three-word-outage-1217/rank.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-funniest-three-word-production-793ef318)
+[![reward](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318/tanakatsu33/three-word-outage-1217/reward.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-funniest-three-word-production-793ef318)
+
+A three-word production outage alert with an unfortunately familiar explanation: Rollback Failed Spectacularly (the backup was production too).
+Run `python3 main.py` to write the exact 61-byte entry, without a trailing newline, to `entry.txt` in `MAKEFUN_OUTPUT_DIR` (or `/output` when unset or empty).
